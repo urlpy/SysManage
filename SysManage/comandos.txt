@@ -1,0 +1,17 @@
+--------------METERSE A LA CARPETA DEL PROYECTO---------------
+
+cd C:\Users\rengo\OneDrive\Documents\Fernando\SysManage
+
+---------------EJECUCION DE APP PRINCIPAL-----------------
+
+python main.py
+
+---------------EJECUCION DE TEST----------------
+
+python test_madre.py
+python test_login.py
+python test_principal.py
+
+---------------EJECUCION DE PRUEBA UNITARIA---------------
+
+python -m unittest test_database.py
